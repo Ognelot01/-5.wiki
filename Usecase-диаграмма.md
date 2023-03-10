@@ -1,1 +1,5 @@
-![image](https://user-images.githubusercontent.com/113699332/224204023-0c73d2fc-beab-49e9-a134-1474738a0678.png)
+
+> Диаграмма выполнена на сайте: https://app.diagrams.net/?src=about
+
+![image](https://user-images.githubusercontent.com/113699332/224204199-d87bb4a7-2406-44e0-9f83-040ad0094e9b.png)
+
